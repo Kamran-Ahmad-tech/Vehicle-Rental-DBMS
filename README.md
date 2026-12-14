@@ -192,11 +192,3 @@ The whole transaction rolls back, so the rental is not saved either.
 - SQLite suits a demo. A larger system could move to PostgreSQL for row-level locks,
   exclusion constraints and stored procedures.
 
-## 👥 Team
-
-| Name | Roll number | Contribution |
-|---|---|---|
-| *Your name* | *Roll no.* | *Your part* |
-| *Member name* | *Roll no.* | *Their part* |
-
-**Instructor:** *Teacher's name*
